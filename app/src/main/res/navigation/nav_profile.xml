@@ -1,0 +1,19 @@
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/profile_graph"
+    app:startDestination="@id/profileFragment">
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.navigation.fragments.ProfileFragment"
+        android:label="Profile">
+
+        <argument
+            android:name="username"
+            app:argType="string" />
+
+        <!-- Deep Link -->
+        <deepLink
+            app:uri="myapp://profile" />
+    </fragment>
+</navigation>
